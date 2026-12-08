@@ -1,0 +1,5 @@
+Git quick start
+
+git status command is used to show the local history that is untracked files and tracked files present under the current branch 
+git add command is used to add unstaged changes to staged area so they are considered ready to be committed and pushed . 
+git commit is used to move changes from staged area to repo changes means they are ready to be pushed . 
